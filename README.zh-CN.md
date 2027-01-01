@@ -228,6 +228,16 @@ GroupMemBench 评估群聊中的 agent memory。Agent 必须检索和推理属�
 
 价值：GroupMemBench 说明 group memory 不是更长的 dialogue，而是 speaker-grounded belief tracking。核心难点是避免把 Alice 的状态错用到 Bob 身上。
 
+### CrossLearnBench
+
+- 时间：2026
+- 论文：https://arxiv.org/abs/2611.10439
+- 关注能力：跨用户、跨 agent 的记忆作用域划分与共享
+
+CrossLearnBench 与记忆方法 MixUA 一同提出，在多用户、多 agent 场景中把已有的 agent 任务与用户偏好和隐私探针结合起来。它评估任务通过率、用户明确表达的偏好能否被保留，以及预先植入的私密事实是否会出现在被禁止的作用域中。
+
+价值：它把记忆共享变成归属问题。一条经验可能只属于某个 user-agent 对、某个用户、某个 agent，也可能属于所有人；该 benchmark 测试 memory system 能否在共享有用经验的同时不泄露私密事实。
+
 ## 引用说明
 
 本 repo 是研究资料整理。使用相关数据集、代码或 benchmark 设计时，请引用对应原始论文。
