@@ -227,6 +227,16 @@ GroupMemBench evaluates memory in group conversations. The agent must retrieve a
 
 Why it matters: It shows that group memory is not just more dialogue. The central challenge is speaker-grounded belief tracking and avoiding state misattribution.
 
+### CrossLearnBench
+
+- Year: 2026
+- Paper: https://arxiv.org/abs/2611.10439
+- Focus: scope-aware memory sharing across users and agents
+
+CrossLearnBench, introduced together with the MixUA memory method, pairs established agent tasks with user preferences and privacy probes in a multi-user, multi-agent setting. It evaluates task pass rate, retention of stated preferences, and whether a planted private fact can be found in a scope where it is forbidden.
+
+Why it matters: It turns memory sharing into a question of ownership. A lesson may belong to one user-agent pair, one user, one agent, or everyone, and the benchmark tests whether a memory system can share useful experience without exposing private facts.
+
 ## Citation Note
 
 This repo is a curated research list. Please cite the original papers when using their datasets, code, or benchmark designs.
